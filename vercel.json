@@ -1,0 +1,12 @@
+{
+  "buildCommand": "npm run build:01",
+  "outputDirectory": "src/dist",
+  "framework": null,
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" },
+    { "source": "/oc-api/(.*)", "destination": "/api/run" }
+  ],
+  "env": {
+    "NODE_VERSION": "22"
+  }
+}
