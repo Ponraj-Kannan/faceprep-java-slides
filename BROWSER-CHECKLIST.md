@@ -61,16 +61,9 @@
 
 ### Environment Variables
 
-**Variable 1:**
-- [ ] Key: `VITE_EXECUTION_API_URL`
-- [ ] Value: `http://136.111.214.182:3000/run`
-- [ ] ✅ Production
-- [ ] ✅ Preview
-- [ ] ✅ Development
-- [ ] Click **"Add"**
+**Add This ONE Variable:**
 
-**Variable 2:**
-- [ ] Key: `VITE_EXECUTION_API_KEY`
+- [ ] Key: `VITE_ONECOMPILER_API_KEY`
 - [ ] Value: `oc_44p2rak7p_44p2rak88_873f73ecc8b6756b8fc0f923f3a4eb50292d920a60132c6c`
 - [ ] ✅ Production
 - [ ] ✅ Preview
@@ -149,8 +142,8 @@ https://your-project-name.vercel.app
 
 ### If Code Execution Fails:
 - [ ] Go to Vercel → Settings → Environment Variables
-- [ ] Verify both variables exist
-- [ ] Check variable names (no typos)
+- [ ] Verify this variable exists: `VITE_ONECOMPILER_API_KEY`
+- [ ] Check variable name (no typos)
 - [ ] Redeploy: Deployments → ... → Redeploy
 
 ### If Repository Not Showing:

@@ -156,17 +156,9 @@ This is **VERY IMPORTANT** for code execution to work!
 
 Scroll down to **"Environment Variables"** section:
 
-**Variable 1:**
-1. In the "Key" field, type: `VITE_EXECUTION_API_URL`
-2. In the "Value" field, type: `http://136.111.214.182:3000/run`
-3. Make sure all three checkboxes are checked:
-   - ✅ Production
-   - ✅ Preview
-   - ✅ Development
-4. Click **"Add"** button
+**Add This ONE Variable:**
 
-**Variable 2:**
-1. In the "Key" field, type: `VITE_EXECUTION_API_KEY`
+1. In the "Key" field, type: `VITE_ONECOMPILER_API_KEY`
 2. In the "Value" field, type: `oc_44p2rak7p_44p2rak88_873f73ecc8b6756b8fc0f923f3a4eb50292d920a60132c6c`
 3. Make sure all three checkboxes are checked:
    - ✅ Production
@@ -174,7 +166,9 @@ Scroll down to **"Environment Variables"** section:
    - ✅ Development
 4. Click **"Add"** button
 
-**You should now see both variables listed below.**
+**You should now see the variable listed below.**
+
+**⚠️ Important:** You only need **ONE** environment variable: `VITE_ONECOMPILER_API_KEY`
 
 ---
 
@@ -315,15 +309,14 @@ Make sure everything works:
 
 **Solutions:**
 
-1. **Check Environment Variables:**
+1. **Check Environment Variable:**
    - Go to Vercel Dashboard
    - Click your project
    - Click "Settings" tab
    - Click "Environment Variables"
-   - Verify both variables are there:
-     - `VITE_EXECUTION_API_URL`
-     - `VITE_EXECUTION_API_KEY`
-   - If missing, add them and redeploy
+   - Verify this variable exists:
+     - `VITE_ONECOMPILER_API_KEY`
+   - If missing, add it and redeploy
 
 2. **Redeploy:**
    - Go to "Deployments" tab
